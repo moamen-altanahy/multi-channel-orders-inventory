@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أوامر المخزون متعدد القنوات · Multi-channel orders</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+.hero{background:linear-gradient(135deg,#0f172a,#1e40af 60%,#0d9488);color:#fff;padding:18px 14px 22px}
+.hero .top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:10.5px;letter-spacing:.06em;opacity:.95}
+.hero .top span:first-child{flex:1 1 auto}
+nav.tabs{display:flex;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+nav.tabs button{font-size:12px;padding:9px 8px;white-space:nowrap;flex:0 0 auto}
+.hero h1{font-size:22px;margin:10px 0 6px;line-height:1.35}
+.hero p{margin:0;font-size:12.5px;opacity:.92}
+.btn{border:1px solid #cbd5e1;background:#fff;border-radius:8px;padding:7px 10px;font:inherit;font-size:13px;cursor:pointer}
+.btn.p{background:#1e40af;border-color:#1e40af;color:#fff}
+.btn.d{background:#fee2e2;border-color:#fecaca;color:#b91c1c}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+label.f{display:block;font-size:12px;color:#475569;margin:8px 0 4px}
+select,input{font:inherit;font-size:14px;padding:8px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;width:100%;box-sizing:border-box}
+.msg{padding:10px;border-radius:8px;font-size:13px;margin-top:10px}
+.msg.ok{background:#dcfce7;color:#166534}.msg.err{background:#fee2e2;color:#991b1b}
+.draft{font-size:13px;margin-top:8px}
+.draft .li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed #e2e8f0}
+footer{padding:16px 14px 28px;font-size:11.5px;color:#475569;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="top"><span>PROJECT 16 · POSTGRES · REAL INVOICES</span><span class="row"><a class="btn" id="gh" href="#" target="_blank" rel="noopener">GitHub</a><button class="btn" id="lang">English</button></span></div>
+  <h1 data-ar="أوامر المخزون متعدد القنوات" data-en="Multi-channel orders and inventory"></h1>
+  <p data-ar="قاعدة بيانات Postgres حقيقية · 40 منتجًا و400 فاتورة من ديسمبر 2011 (UCI Online Retail II)" data-en="A real Postgres database · 40 products and 400 December 2011 invoices (UCI Online Retail II)"></p>
+</div>
+<nav class="tabs" id="tabs">
+  <button data-t="ov" data-ar="نظرة عامة" data-en="Overview"></button>
+  <button data-t="pr" data-ar="المنتجات والمخزون" data-en="Products & stock"></button>
+  <button data-t="new" data-ar="طلب جديد" data-en="New order"></button>
+  <button data-t="or" data-ar="الطلبات" data-en="Orders"></button>
+</nav>
+<main class="wrap">
+  <section id="tab-ov">
+    <div class="kpis" id="kpis"></div>
+    <div class="card"><h3 data-ar="الإيراد حسب القناة" data-en="Revenue by channel"></h3><div id="c-ch"></div></div>
+    <div class="card"><h3 data-ar="أعلى 10 منتجات بالمبيعات (وحدات)" data-en="Top 10 products by units sold"></h3><div id="c-top"></div></div>
+  </section>
+  <section id="tab-pr" hidden>
+    <div class="filters">
+      <label class="row" style="font-size:13px"><input type="checkbox" id="low" style="width:auto"> <span data-ar="المخزون المنخفض فقط" data-en="Low stock only"></span></label>
+      <input id="q" placeholder="بحث بالاسم أو الكود" style="max-width:220px">
+    </div>
+    <div class="card"><h3 data-ar="المخزون الحالي" data-en="Current stock"></h3><div id="t-pr"></div></div>
+  </section>
+  <section id="tab-new" hidden>
+    <div class="card">
+      <h3 data-ar="تسجيل طلب" data-en="Record an order"></h3>
+      <label class="f" data-ar="القناة" data-en="Channel"></label>
+      <select id="ch">
+        <option value="website">Website (هذا التطبيق)</option>
+        <option value="retail">Retail</option>
+        <option value="wholesale">Wholesale</option>
+        <option value="export">Export</option>
+      </select>
+      <label class="f" data-ar="اسم العميل" data-en="Customer name"></label>
+      <input id="cust" placeholder="مثال: Nour">
+      <label class="f" data-ar="أضف صنفًا" data-en="Add a line"></label>
+      <div class="row"><select id="prod" style="flex:1 1 60%"></select><input id="qty" type="number" min="1" value="1" style="width:80px"><button class="btn" id="add" data-ar="إضافة" data-en="Add"></button></div>
+      <div class="draft" id="draft"></div>
+      <div class="row" style="margin-top:10px"><strong id="total" style="font-size:15px"></strong></div>
+      <button class="btn p" id="submit" style="margin-top:10px;width:100%" data-ar="تسجيل الطلب في قاعدة البيانات" data-en="Save order to the database"></button>
+      <div id="msg"></div>
+    </div>
+  </section>
+  <section id="tab-or" hidden>
+    <div class="filters"><select id="fch" style="max-width:200px">
+      <option value="all" data-ar="كل القنوات" data-en="All channels"></option>
+      <option value="website">Website</option><option value="retail">Retail</option><option value="wholesale">Wholesale</option><option value="export">Export</option>
+    </select></div>
+    <div class="card"><h3 data-ar="الطلبات المسجلة" data-en="Recorded orders"></h3><div id="t-or"></div></div>
+  </section>
+</main>
+<footer>
+  <div data-ar="البيانات: كتالوج المخزون وأوامر الفواتير من UCI Machine Learning Repository — Online Retail II (CC BY 4.0). الطلبات التي تضيفها هنا تُكتب في قاعدة Postgres حقيقية." data-en="Data: the product catalogue and invoice orders come from the UCI Machine Learning Repository — Online Retail II (CC BY 4.0). Orders you add here are written to a real Postgres database."></div>
+</footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "multi-channel-orders-inventory",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Multi-channel orders and inventory system on Postgres, seeded from the UCI Online Retail II dataset",
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "scripts": {
+    "test": "node --test tests/logic.test.cjs",
+    "seed": "node db/seed.mjs"
+  }
+}
