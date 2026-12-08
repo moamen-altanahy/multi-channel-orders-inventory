@@ -1,6 +1,11 @@
 'use strict';
 const { pool } = require('./_db');
 const L = require('../lib/logic.cjs');
+const H = require('../lib/hardening.cjs');
+
+// Saving an order is a write: 20 an hour per client, then 429 with Retry-After.
+const WRITE_LIMITER = new H.WindowLimiter(20, 60 * 60 * 1000);
+const MAX_BODY_BYTES = 64 * 1024;
 
 async function list(req, res) {
   const channel = req.query && req.query.channel;
@@ -21,13 +26,14 @@ async function list(req, res) {
       limit $${params.length}`,
     params
   );
-  res.setHeader('Cache-Control', 'no-store');
   res.status(200).json({ count: rows.length, orders: rows });
 }
 
-async function create(req, res) {
+async function create(req, res, id) {
+  const declared = Number(req.headers && (req.headers['content-length'] || 0));
+  if (declared > MAX_BODY_BYTES) return H.fail(res, id, 413, 'body_too_large');
   const v = L.validateOrder(req.body || {});
-  if (!v.ok) return res.status(400).json({ error: 'invalid_order', errors: v.errors });
+  if (!v.ok) return H.fail(res, id, 400, 'invalid_order', { errors: v.errors });
 
   const client = await pool.connect();
   try {
@@ -41,7 +47,7 @@ async function create(req, res) {
     const check = L.checkStock(v.items, stock);
     if (!check.ok) {
       await client.query('rollback');
-      return res.status(409).json({ error: 'stock_conflict', shortages: check.shortages });
+      return H.fail(res, id, 409, 'stock_conflict', { shortages: check.shortages });
     }
     const bySku = new Map(prods.map((p) => [p.sku, p]));
     const lines = [...check.merged].map(([sku, qty]) => ({
@@ -80,14 +86,23 @@ async function create(req, res) {
     });
   } catch (e) {
     try { await client.query('rollback'); } catch (_) {}
-    res.status(500).json({ error: 'db_error', message: e.message });
+    throw e;
   } finally {
     client.release();
   }
 }
 
-module.exports = async (req, res) => {
+module.exports = H.wrap(async (req, res, id) => {
   if (req.method === 'GET') return list(req, res);
-  if (req.method === 'POST') return create(req, res);
-  return res.status(405).json({ error: 'GET or POST only' });
-};
+  if (req.method === 'POST') {
+    const budget = WRITE_LIMITER.check(H.clientKey(req));
+    if (!budget.ok) {
+      res.setHeader('Retry-After', String(budget.retryAfter));
+      return H.fail(res, id, 429, 'too_many_writes', { retryAfter: budget.retryAfter });
+    }
+    return create(req, res, id);
+  }
+  return H.fail(res, id, 405, 'method_not_allowed');
+});
+
+module.exports.WRITE_LIMITER = WRITE_LIMITER;

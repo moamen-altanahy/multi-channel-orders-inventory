@@ -1,8 +1,9 @@
 'use strict';
 const { pool } = require('./_db');
-module.exports = async (req, res) => {
-  try {
-    if (req.method !== 'GET') return res.status(405).json({ error: 'GET only' });
+const H = require('../lib/hardening.cjs');
+module.exports = H.wrap(async (req, res, id) => {
+  {
+    if (req.method !== 'GET') return H.fail(res, id, 405, 'method_not_allowed');
     const [byChannel, totals, low, top] = await Promise.all([
       pool.query(`select channel, count(*)::int as orders, sum(total)::float8 as revenue, sum(units)::int as units
                     from orders group by channel order by revenue desc`),
@@ -14,14 +15,19 @@ module.exports = async (req, res) => {
                     from order_items i join products p on p.id=i.product_id
                    group by p.name order by units desc limit 10`),
     ]);
-    res.setHeader('Cache-Control', 'no-store');
-    res.status(200).json({
+    const data = {
       byChannel: byChannel.rows,
       totals: totals.rows[0],
       lowStock: low.rows[0].n,
       topProducts: top.rows,
-    });
-  } catch (e) {
-    res.status(500).json({ error: 'db_error', message: e.message });
+    };
+    const section = req.query && req.query.section;
+    if (section) {
+      if (!Object.prototype.hasOwnProperty.call(data, section)) {
+        return H.fail(res, id, 400, 'unknown_section', { available: Object.keys(data).sort() });
+      }
+      return res.status(200).json({ [section]: data[section] });
+    }
+    res.status(200).json(data);
   }
-};
+});

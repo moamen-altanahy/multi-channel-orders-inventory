@@ -7,7 +7,7 @@
     "pg": "^8.23.1"
   },
   "scripts": {
-    "test": "node --test tests/logic.test.cjs",
+    "test": "node --test tests/logic.test.cjs tests/hardening.test.cjs",
     "seed": "node db/seed.mjs"
   }
 }

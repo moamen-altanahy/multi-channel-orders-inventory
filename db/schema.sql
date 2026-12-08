@@ -32,3 +32,7 @@ create table if not exists order_items (
 
 create index if not exists order_items_order_idx on order_items(order_id);
 create index if not exists orders_channel_idx on orders(channel);
+
+-- The order list reads newest first, and the channel view reads newest first within a channel.
+create index if not exists orders_ordered_at_idx on orders (ordered_at desc, id desc);
+create index if not exists orders_channel_ordered_idx on orders (channel, ordered_at desc, id desc);
