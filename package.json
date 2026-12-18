@@ -8,6 +8,14 @@
   },
   "scripts": {
     "test": "node --test tests/logic.test.cjs tests/hardening.test.cjs",
-    "seed": "node db/seed.mjs"
+    "seed": "node db/seed.mjs",
+    "start": "node server.js",
+    "test:ci": "node scripts/test-run.mjs 'tests/*.test.cjs'",
+    "test:e2e": "node tests/e2e.mjs",
+    "load": "node scripts/load-test.mjs",
+    "status": "node scripts/status-report.mjs"
+  },
+  "devDependencies": {
+    "embedded-postgres": "^19.0.0-beta.20"
   }
 }

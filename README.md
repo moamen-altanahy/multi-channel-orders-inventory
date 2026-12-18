@@ -78,3 +78,15 @@ curl -s -X POST https://multi-channel-orders-inventory.vercel.app/api/orders \
 ## Screenshots
 
 `screenshots/ov.png`, `pr.png`, `new.png`, `or.png` — captured from the live deployment at 390px wide.
+
+## Production status
+
+This deployment reports its own numbers. `GET /status` is a page inside the app that shows the test
+count, coverage, the last CI run, a live health probe and the measured p95 response time; the same
+numbers are available as JSON at `GET /status.json`. They are written by the CI pipeline from the
+test, coverage and load runs and committed back, never typed by hand.
+
+- `GET /health` — dependency check, 200 when everything answers, 503 when one does not; no login.
+- `GET /status` — the status page; `GET /status.json` — the raw numbers.
+- `POST /api/errors` — browser error reports; `GET /api/errors/summary` — the count and the last few.
+- `docs/ARCHITECTURE.md`, `docs/DECISIONS.md`, `docs/RUNBOOK.md`, `docs/CASE-STUDY.md`.
