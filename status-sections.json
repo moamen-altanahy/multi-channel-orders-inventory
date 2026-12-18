@@ -19,8 +19,9 @@
     ]
   },
   "seed": {
-    "script": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/db/seed.mjs",
-    "label": "real UCI retail orders"
+    "script": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/scripts/seed-demo.mjs",
+    "label": "real UCI retail data + 3 demo orders",
+    "detail": "db/seed.mjs loads the real Online Retail II invoices; scripts/seed-demo.mjs adds three orders a reviewer can see and click (one unit at the cheapest price, a wholesale quantity, an order on a non-default channel). An invalid order is refused with a 400 that names the missing fields."
   },
   "staging": {},
   "monitoring": {},
