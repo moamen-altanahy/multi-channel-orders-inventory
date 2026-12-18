@@ -1,11 +1,22 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/health", "destination": "/api/ops?kind=health" },
-    { "source": "/status", "destination": "/api/ops?kind=status" },
-    { "source": "/status.json", "destination": "/api/ops?kind=statusjson" }
+    {
+      "source": "/health",
+      "destination": "/api/ops?kind=health"
+    },
+    {
+      "source": "/status",
+      "destination": "/api/ops?kind=status"
+    },
+    {
+      "source": "/status.json",
+      "destination": "/api/ops?kind=statusjson"
+    }
   ],
   "functions": {
-    "api/*.js": { "includeFiles": ["status.json", "ops/**"] }
+    "api/*.js": {
+      "includeFiles": "{status.json,ops/**}"
+    }
   }
 }
