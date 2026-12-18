@@ -1,0 +1,35 @@
+{
+  "docs": {
+    "architecture": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/ARCHITECTURE.md",
+    "decisions": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/DECISIONS.md",
+    "runbook": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/RUNBOOK.md",
+    "caseStudy": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/CASE-STUDY.md",
+    "ci": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/.github/workflows/ci.yml",
+    "loadTest": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/scripts/load-test.mjs"
+  },
+  "security": {
+    "audit": null,
+    "note": "Stock movements are recorded per order; a per-user audit row is pending.",
+    "rateLimit": "per client, from the environment (RATE_LIMIT / WRITE_LIMIT_PER_HOUR)",
+    "evidence": [
+      {
+        "label": "docs/DECISIONS.md",
+        "href": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/DECISIONS.md"
+      }
+    ]
+  },
+  "seed": {
+    "script": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/db/seed.mjs",
+    "label": "real UCI retail orders"
+  },
+  "staging": {},
+  "monitoring": {},
+  "demo": {
+    "validation": {
+      "method": "POST",
+      "path": "/api/orders",
+      "body": {}
+    }
+  },
+  "p95BudgetMs": 2000
+}
