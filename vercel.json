@@ -20,6 +20,10 @@
     {
       "source": "/demo/forbidden",
       "destination": "/api/ops?kind=demo-forbidden"
+    },
+    {
+      "source": "/demo/rollback",
+      "destination": "/api/ops?kind=demo-rollback"
     }
   ],
   "functions": {
