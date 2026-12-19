@@ -5,7 +5,8 @@ const kit = require('../ops/kit_node.cjs');
 
 module.exports = async (req, res) => {
     const kind = (req.query && req.query.kind) || 'health';
-    const route = kind === 'status' ? '/status' : kind === 'statusjson' ? '/status.json' : '/health';
+    const route = kind === 'status' ? '/status' : kind === 'statusjson' ? '/status.json'
+      : kind === 'demo-limited' ? '/demo/limited' : kind === 'demo-forbidden' ? '/demo/forbidden' : '/health';
     await kit.handleRaw(
         { url: route, method: req.method, headers: req.headers, on: typeof req.on === 'function' ? req.on.bind(req) : undefined },
         res,

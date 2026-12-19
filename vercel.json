@@ -12,6 +12,14 @@
     {
       "source": "/status.json",
       "destination": "/api/ops?kind=statusjson"
+    },
+    {
+      "source": "/demo/limited",
+      "destination": "/api/ops?kind=demo-limited"
+    },
+    {
+      "source": "/demo/forbidden",
+      "destination": "/api/ops?kind=demo-forbidden"
     }
   ],
   "functions": {
