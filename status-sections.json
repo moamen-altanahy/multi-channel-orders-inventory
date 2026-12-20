@@ -25,7 +25,13 @@
     "detail": "db/seed.mjs loads the real Online Retail II invoices; scripts/seed-demo.mjs adds three orders a reviewer can see and click (one unit at the cheapest price, a wholesale quantity, an order on a non-default channel). An invalid order is refused with a 400 that names the missing fields."
   },
   "staging": {},
-  "monitoring": {},
+  "monitoring": {
+    "drill": {
+      "ok": true,
+      "summary": "backup and restore drill run 2026-12-20T00:04:28.993Z: 3 tables and 2 rows exported from the live database and re-imported into a scratch database built from the same schema, row counts identical",
+      "log": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/raw/main/docs/restore-drill.json"
+    }
+  },
   "demo": {
     "validation": {
       "method": "POST",

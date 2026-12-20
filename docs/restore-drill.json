@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "source": "postgres://postgres:***@localhost:54351/mcdrill",
+  "startedAt": "2026-12-20T00:04:28.993Z",
+  "tables": {
+    "order_items": 0,
+    "orders": 2,
+    "products": 0
+  },
+  "restored": {
+    "order_items": 0,
+    "orders": 2,
+    "products": 0
+  },
+  "rows": 2,
+  "summary": "backup and restore drill run 2026-12-20T00:04:28.993Z: 3 tables and 2 rows exported from the live database and re-imported into a scratch database built from the same schema, row counts identical",
+  "database": "mcdrill",
+  "finishedAt": "2026-12-20T00:04:29.088Z"
+}
