@@ -10,7 +10,8 @@ const ROUTES = {
     '/api/products': require('./api/products'),
     '/api/stats': require('./api/stats'),
 };
-const STATIC = { '/': 'index.html', '/app.js': 'app.js', '/kit.css': 'kit.css', '/kit.js': 'kit.js' };
+const STATIC = { '/': 'index.html', '/app.js': 'app.js', '/kit.css': 'kit.css', '/kit.js': 'kit.js',
+                 '/demo/video': 'docs/walkthrough-video.mp4' };
 const PORT = Number(process.env.PORT || 3000);
 
 function dbCheck() {
@@ -50,7 +51,8 @@ const server = http.createServer(async (req, res) => {
         const file = STATIC[clean];
         if (file) {
             const full = path.join(__dirname, 'public', file);
-            const type = file.endsWith('.js') ? 'application/javascript' : file.endsWith('.css') ? 'text/css' : 'text/html';
+            const type = file.endsWith('.js') ? 'application/javascript' : file.endsWith('.css') ? 'text/css'
+                : file.endsWith('.mp4') ? 'video/mp4' : 'text/html';
             res.setHeader('Content-Type', type + '; charset=utf-8');
             return fs.createReadStream(full).pipe(res);
         }
