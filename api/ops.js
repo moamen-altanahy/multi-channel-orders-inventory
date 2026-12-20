@@ -32,7 +32,7 @@ module.exports = async (req, res) => {
     const route = kind === 'status' ? '/status' : kind === 'statusjson' ? '/status.json'
       : kind === 'demo-limited' ? '/demo/limited' : kind === 'demo-forbidden' ? '/demo/forbidden'
       : kind === 'demo-rollback' ? '/demo/rollback'
-      : kind === 'demo-video' ? '/demo/video' : '/health';
+      : kind === 'demo-video' ? '/demo/video' : kind === 'statussections' ? '/status-sections.json' : '/health';
     await kit.handleRaw(
         { url: route, method: req.method, headers: req.headers, on: typeof req.on === 'function' ? req.on.bind(req) : undefined },
         res,
