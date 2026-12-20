@@ -2,6 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/demo/video",
+      "destination": "/docs/walkthrough-video.mp4"
+    },
+    {
       "source": "/health",
       "destination": "/api/ops?kind=health"
     },
