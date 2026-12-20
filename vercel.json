@@ -28,6 +28,10 @@
     {
       "source": "/docs",
       "destination": "/api/ops?kind=docs"
+    },
+    {
+      "source": "/demo/video",
+      "destination": "/api/ops?kind=demo-video"
     }
   ],
   "functions": {
