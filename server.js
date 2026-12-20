@@ -19,6 +19,11 @@ function dbCheck() {
 }
 
 const server = http.createServer(async (req, res) => {
+    // The same headers Vercel applies to every path (see vercel.json), so a local run and the
+    // deployed site answer alike - the e2e check found the deployed-only gap.
+    res.setHeader('X-Frame-Options', 'DENY');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'same-origin');
     try {
         if (await kit.handleRaw(req, res, { appName: 'Multi-channel Orders and Inventory', dbCheck })) return;
 
