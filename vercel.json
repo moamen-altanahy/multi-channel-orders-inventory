@@ -36,7 +36,7 @@
   ],
   "functions": {
     "api/*.js": {
-      "includeFiles": "{status.json,ops/**}"
+      "includeFiles": "{status.json,ops/**,docs/walkthrough-video.mp4}"
     }
   }
 }
