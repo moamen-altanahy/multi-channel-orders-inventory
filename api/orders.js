@@ -1,5 +1,6 @@
 'use strict';
 const { pool } = require('./_db');
+const { limited } = require('./_limit');
 const L = require('../lib/logic.cjs');
 const H = require('../lib/hardening.cjs');
 
@@ -93,6 +94,7 @@ async function create(req, res, id) {
 }
 
 module.exports = H.wrap(async (req, res, id) => {
+    if (limited(req, res)) return;   // per-client read budget, before any work
   if (req.method === 'GET') return list(req, res);
   if (req.method === 'POST') {
     const budget = WRITE_LIMITER.check(H.clientKey(req));

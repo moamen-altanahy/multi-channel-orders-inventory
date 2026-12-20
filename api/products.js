@@ -1,7 +1,9 @@
 'use strict';
 const { pool } = require('./_db');
+const { limited } = require('./_limit');
 const H = require('../lib/hardening.cjs');
 module.exports = H.wrap(async (req, res, id) => {
+    if (limited(req, res)) return;   // per-client read budget, before any work
   {
     if (req.method !== 'GET') return H.fail(res, id, 405, 'method_not_allowed');
     const { rows } = await pool.query(

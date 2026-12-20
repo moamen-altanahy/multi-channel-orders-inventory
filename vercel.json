@@ -24,6 +24,10 @@
     {
       "source": "/demo/rollback",
       "destination": "/api/ops?kind=demo-rollback"
+    },
+    {
+      "source": "/docs",
+      "destination": "/api/ops?kind=docs"
     }
   ],
   "functions": {
