@@ -1,48 +1,71 @@
-# Runbook — Multi-channel Orders and Inventory
+# Runbook — Multi-channel orders and inventory
 
-## Run it locally
+## 1. Check the service
+
+```bash
+curl -s https://multi-channel-orders-inventory.vercel.app/health | jq .
+curl -s https://multi-channel-orders-inventory.vercel.app/status.json | jq '.tests, .load'
+```
+
+`/health` checks the database and answers 503 when it cannot reach it. `/status.json` is written by CI; `/status`
+renders it.
+
+## 2. Run it locally
 
 ```bash
 npm ci
-node server.js
+export DATABASE_URL="postgresql://user:pass@host/db"
+node db/seed.mjs           # 40 products, 400 real December 2011 invoices
+node server.js             # http://127.0.0.1:3000
 ```
 
-Then open http://127.0.0.1:3000/health — it answers `{"status":"ok"}` when the database is reachable.
-
-## Environment
+## 3. Environment
 
 | Variable | Meaning |
 | --- | --- |
-| `PORT` | Port the app listens on |
-| `DATABASE_URL` | Database connection string where the project uses a server |
-| `RATE_LIMIT` / `WRITE_LIMIT_PER_HOUR` | Per-client request budgets |
-| `GIT_COMMIT` | Commit shown on `/health`; CI sets it |
-| `APP_VERSION` | Version shown on `/health` |
+| `DATABASE_URL` | Postgres connection string, required |
+| `RATE_LIMIT` / `WRITE_LIMIT_PER_HOUR` | request and write budgets |
+| `GIT_COMMIT`, `APP_VERSION` | reported on `/health` |
 
-## Tests
+## 4. Tests, the way CI runs them
 
 ```bash
 node scripts/test-run.mjs 'tests/*.test.cjs'
-node scripts/load-test.mjs        # p95 against a running copy
+node tests/api.e2e.mjs              # against a running app
+node scripts/load-test.mjs          # 200 requests
+node scripts/status-report.mjs      # writes status.json
 ```
 
-## Deploy
+## 5. Deploy
 
-Push to `main`; CI runs the suite, writes `status.json`, commits it back, and the host deploys that commit.
-Push to `staging` for the second deployment with its own data.
+Push to `main`; Vercel deploys the functions and `DATABASE_URL` comes from the project settings. CI commits the fresh
+`status.json`.
 
-## Rollback
+## 6. Rollback
 
-Revert the bad commit on `main` and push. The host redeploys the previous commit; `status.json` follows it,
-so the status page always describes the code that is serving.
+Revert the commit and push. The database is external and the schema is created, not migrated destructively; a rollback
+does not touch stock, which means a bad stock write survives a rollback and has to be corrected with a movement.
 
-## Restore from backup
+## 7. Backup and restore
 
-Postgres: `pg_dump` / `pg_restore` into a scratch database and compare row counts for orders, order_items and products. The seed can rebuild the dataset with `node db/seed.mjs`.
+```bash
+node scripts/backup-restore-drill.mjs    # when present: dump, restore, compare row counts
+pg_dump "$DATABASE_URL" -Fc > inventory-$(date +%F).dump
+```
 
-## When something looks wrong
+No drill result is recorded in `status.json` for this project; the export is the only backup that exists.
 
-1. `curl -s <url>/health` — 503 means a dependency is down; the body names which one.
-2. `<url>/status` — the numbers from the last CI run, including the run link.
-3. Grep the log for the request id the user reported: `requestId=<id>`.
-4. `curl -s <url>/api/errors/summary` — the last client-side errors with their request ids.
+## 8. When something looks wrong
+
+1. `GET /health` — the database check.
+2. `GET /api/stats` — products, orders and low-stock counts; a zero means the seed did not run.
+3. `GET /api/products` — check the stock of the SKU in question.
+4. Take `X-Request-ID` from the header and grep the logs.
+5. Read the load block in `status.json` including the error count.
+
+| Symptom | Likely cause | What to do |
+| --- | --- | --- |
+| An order is refused | not enough stock, checked inside the transaction | expected: the system refuses to oversell |
+| Stock looks lower than the replay implies | opening stock is an assumption (twice the month's units) | compare with the movement history |
+| Test count looks contradictory | the committed `status.json` says 35 passed and 2 failed | re-run the pipeline before quoting it |
+| Every request fails | `DATABASE_URL` missing on the host | set it and redeploy |

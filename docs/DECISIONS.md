@@ -1,43 +1,48 @@
-# Technical decisions — Multi-channel Orders and Inventory
+# Technical decisions — Multi-channel orders and inventory
 
-Each decision below is the one the running deployment actually takes, with the reason and the cost.
+## D-001 — Overselling is prevented in the database, not in the UI
 
-## 1. Status numbers are generated files
+**Chosen.** The order-posting path locks the product row inside the same transaction that writes the order and the
+stock movement, and checks the quantity inside the lock.
+**Rejected.** Checking stock in the browser, or in a read before the write.
+**Why.** Two orders for the last unit is the normal failure of a shop system; a lock is the only thing that holds under
+concurrency.
+**Cost.** Throughput on one SKU is serialised for the length of the transaction, and a slow transaction shows up as
+latency rather than as a wrong number.
 
-`status.json` is written by CI from the runner's own output and committed back with `[skip ci]`. A number
-typed into the page would be a claim; this is a measurement. The committed copy says `"generated": false`
-until a real run replaces it, so an unmeasured deployment is visible as one.
+## D-002 — Cancellations read the movement history
 
-## 2. One operations surface for every project
+**Chosen.** Returning stock reads `stock_movements` for that order and reverses exactly what it took.
+**Rejected.** A running total on the product row that the cancel path decrements.
+**Why.** The movements are the record of what happened; a running total can be right while the history is wrong.
+**Cost.** Cancelling costs a query over the movements instead of a single update.
 
-`/health`, `/status`, `/status.json`, `/api/errors` and `/api/errors/summary` are the same shape in every
-project of the set, so a monitor, a load test and a reviewer only have to learn them once.
+## D-003 — Real orders, stated assumptions
 
-## 3. The access log is JSON lines on stdout
+**Chosen.** The 400 seeded orders are real December 2011 invoices; opening stock (twice the month's units) and reorder
+levels (15% of the month, minimum 5) are labelled assumptions in the UI and the README.
+**Rejected.** Presenting a plausible opening stock as if the dataset had one.
+**Why.** The dataset has no stock column. A reader has to know which numbers came from the data and which were chosen
+to make the replay possible.
+**Cost.** The stock figures are not "the shop's" stock, and the page has to keep saying so.
 
-One object per request with the request id, method, path, status and duration. Any collector reads it
-without a parser, and the request id matches the one the user sees in an error message.
+## D-004 — Channel is a rule over real attributes
 
-## 4. Error tracking is internal
+**Chosen.** Not the United Kingdom means `export`; any line of 100 units or more means `wholesale`; otherwise `retail`.
+**Rejected.** A random assignment, or a channel column the dataset does not have.
+**Why.** The rule is checkable against the invoice and produces a mix that behaves like a real one.
+**Cost.** The channel is an interpretation, not a fact, and the README says so.
 
-The browser posts uncaught errors to `POST /api/errors`; the row keeps the message, stack, url, user agent
-and request id. The summary endpoint reports the count and the last few. No third-party account is needed
-and none is assumed, so the tracking works on any host.
+## D-005 — Numbers on the status page come from the run
 
-## 5. Rate limits are configuration
-
-The limit and window come from the environment (`RATE_LIMIT`, `WRITE_LIMIT_PER_HOUR`), so the CI run can
-raise them and the login and write routes keep their own tighter budgets.
-
-## 6. Stock moves inside the same transaction as the order
+**Chosen.** `status.json` is written from the test, e2e and load outputs.
+**Rejected.** Typed numbers.
+**Why.** A generated file exposes a broken run instead of hiding it.
+**Cost.** The current file records 35 passed and 2 failed in the same run, so it overstates the suite until a clean run
+replaces it.
 
 ## Limits of the free tier
 
-- Vercel functions are stateless: the in-memory limiter is a per-instance budget, not a global one.
-- Stock reservations run inside a single Postgres transaction with row locking; a multi-region deployment would need serialisable isolation instead.
-
-## What is deliberately not here
-
-- No background worker, queue or cron that the hosting plan does not provide.
-- No claim of a global rate limit where the host runs several stateless instances.
-- No customer data, no real personal data and no shared credentials in the seed.
+- No restore drill recorded.
+- No staging deployment with its own database.
+- Assumptions (opening stock, reorder level, channel rule) are part of the demo, not of the data.
