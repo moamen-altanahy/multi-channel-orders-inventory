@@ -43,6 +43,6 @@ replaces it.
 
 ## Limits of the free tier
 
-- No restore drill recorded.
-- No staging deployment with its own database.
+- A restore drill runs and its report is committed: `scripts/restore-drill.mjs` restores a backup into a scratch database and compares every table's row count; the last run compared 3 tables and 2 rows and they matched (`docs/restore-drill.json`).
+- No staging deployment is live yet: the branch and the Vercel project exist and the deploy is scheduled.
 - Assumptions (opening stock, reorder level, channel rule) are part of the demo, not of the data.

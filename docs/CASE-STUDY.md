@@ -49,8 +49,8 @@ the same run. It is reported here as it stands rather than rounded into a clean 
 
 ## What is deliberately not there
 
-No multi-warehouse support and no reservations: the model is one stock pool with movements. No restore drill recorded.
-No staging deployment with its own database.
+No multi-warehouse support and no reservations: the model is one stock pool with movements. A restore drill runs (scripts/restore-drill.mjs) and its report is committed at `docs/restore-drill.json`: 3 tables and 2 rows matched after restoring a backup into a scratch database.
+Staging is not live yet: the branch and the Vercel project exist and the deploy is scheduled.
 
 ---
 

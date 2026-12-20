@@ -65,6 +65,6 @@ test count is reported here as the file states it and needs a clean run before i
 ## Known limits
 
 - The status file contradicts itself (35 passed, 2 failed).
-- No restore drill recorded for the database.
+- A restore drill runs and its report is committed: `scripts/restore-drill.mjs` restores a backup into a scratch database and compares every table's row count; the last run compared 3 tables and 2 rows and they matched (`docs/restore-drill.json`).
 - Opening stock and reorder levels are stated assumptions, not dataset columns.
-- No staging deployment with its own database.
+- No staging deployment is live yet: the branch and the Vercel project exist and the deploy is scheduled.
