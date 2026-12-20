@@ -72,5 +72,6 @@
   },
   "media": {
     "caseStudy": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/CASE-STUDY.md"
-  }
+  },
+  "numbersUrl": "https://raw.githubusercontent.com/moamen-altanahy/multi-channel-orders-inventory/main/status.json"
 }
