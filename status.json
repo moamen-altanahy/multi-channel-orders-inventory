@@ -1,29 +1,40 @@
 {
   "generated": true,
-  "generatedAt": "2026-12-18T11:16:58.560Z",
-  "commit": "3f295213958bdbd70a67fed4f32b82242fe82cf5",
+  "generatedAt": "2026-12-20T02:21:26.290Z",
+  "commit": "8909b7256dd2e88e27fef58c7e8cf9f40d563138",
   "branch": "main",
-  "runId": "50283938938",
-  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/50283938938",
+  "runId": "50569837038",
+  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/50569837038",
   "tests": {
     "unit": 27,
     "integration": 0,
-    "e2e": 8,
-    "total": 35,
-    "passed": 35,
-    "failed": 2
+    "e2e": 10,
+    "skipped": 0,
+    "total": 37,
+    "passed": 37,
+    "failed": 0,
+    "valid": true
   },
   "coverage": {
-    "statements": 95.38,
-    "branches": 84.07,
-    "functions": 95,
-    "lines": 95.38
+    "statements": 93.16,
+    "branches": 80,
+    "functions": 95.45,
+    "lines": 93.16
   },
   "load": {
-    "p95Ms": 30,
+    "p95Ms": 23.4,
     "requests": 200,
     "errors": 0,
     "rateLimited": 0
+  },
+  "audit": {
+    "tool": "npm audit",
+    "critical": 0,
+    "high": 0,
+    "moderate": 0,
+    "low": 0,
+    "total": 0,
+    "at": "2026-12-20"
   },
   "whatsNew": [
     "A production status page at /status fed by CI.",
