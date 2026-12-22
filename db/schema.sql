@@ -36,3 +36,13 @@ create index if not exists orders_channel_idx on orders(channel);
 -- The order list reads newest first, and the channel view reads newest first within a channel.
 create index if not exists orders_ordered_at_idx on orders (ordered_at desc, id desc);
 create index if not exists orders_channel_ordered_idx on orders (channel, ordered_at desc, id desc);
+
+-- One row per accepted write, written in the same transaction as the change it describes.
+create table if not exists audit (
+  id bigserial primary key,
+  ts timestamptz not null default now(),
+  action text not null,
+  request_id text,
+  detail jsonb
+);
+create index if not exists audit_ts_idx on audit (ts desc);

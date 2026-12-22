@@ -7,6 +7,7 @@ const kit = require('./ops/kit_node.cjs');
 
 const ROUTES = {
     '/api/orders': require('./api/orders'),
+    '/api/audit': require('./api/audit'),
     '/api/products': require('./api/products'),
     '/api/stats': require('./api/stats'),
 };

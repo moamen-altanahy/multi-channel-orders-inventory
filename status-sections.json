@@ -9,8 +9,8 @@
     "api": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/ARCHITECTURE.md#routes"
   },
   "security": {
-    "audit": null,
-    "note": "Stock movements are recorded per order; a per-user audit row is pending.",
+    "audit": "/api/audit",
+    "note": "Every accepted order writes an audit row in the same transaction as the order; GET /api/audit is public and returns the newest rows with no customer data in them. A refused order writes nothing, and a 429 carries Retry-After.",
     "rateLimit": "per client, from the environment (RATE_LIMIT / WRITE_LIMIT_PER_HOUR)",
     "evidence": [
       {

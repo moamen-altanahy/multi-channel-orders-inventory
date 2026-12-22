@@ -68,3 +68,11 @@ test count is reported here as the file states it and needs a clean run before i
 - A restore drill runs and its report is committed: `scripts/restore-drill.mjs` restores a backup into a scratch database and compares every table's row count; the last run compared 3 tables and 2 rows and they matched (`docs/restore-drill.json`).
 - Opening stock and reorder levels are stated assumptions, not dataset columns.
 - No staging deployment is live yet: the branch and the Vercel project exist and the deploy is scheduled.
+
+## Audit log (added 22 Dec 2026)
+
+An accepted order writes one row to `audit` **inside the same transaction** as the order and its
+stock movements, so there is no state where an order exists without its audit row. `GET /api/audit`
+is public and returns the newest rows — action, request id, order number — with no customer data, so
+anyone can check the claim rather than trust it. Refused writes (stock conflict, validation, 429)
+write no row because they changed nothing.
