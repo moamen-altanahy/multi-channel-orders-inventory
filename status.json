@@ -1,28 +1,28 @@
 {
   "generated": true,
-  "generatedAt": "2026-12-21T06:57:34.755Z",
-  "commit": "827a8dc80aa0169dc6146e19cb3cc71b2849a4e8",
+  "generatedAt": "2026-12-23T04:46:25.616Z",
+  "commit": "58b56d437590815857031555c8689db20a44bec7",
   "branch": "main",
-  "runId": "50747035213",
-  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/50747035213",
+  "runId": "51249868304",
+  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/51249868304",
   "tests": {
     "unit": 27,
     "integration": 0,
-    "e2e": 10,
+    "e2e": 11,
     "skipped": 0,
-    "total": 37,
-    "passed": 37,
+    "total": 38,
+    "passed": 38,
     "failed": 0,
     "valid": true
   },
   "coverage": {
-    "statements": 93.16,
-    "branches": 80,
+    "statements": 92.4,
+    "branches": 79.68,
     "functions": 95.45,
-    "lines": 93.16
+    "lines": 92.4
   },
   "load": {
-    "p95Ms": 22.1,
+    "p95Ms": 25.4,
     "requests": 200,
     "errors": 0,
     "rateLimited": 0
@@ -34,7 +34,7 @@
     "moderate": 0,
     "low": 0,
     "total": 0,
-    "at": "2026-12-21"
+    "at": "2026-12-23"
   },
   "whatsNew": [
     "A production status page at /status fed by CI.",
@@ -42,5 +42,11 @@
     "JSON access logs with a request id on every response.",
     "An internal error sink at /api/errors with a summary endpoint.",
     "CI on GitHub Actions with tests, end-to-end checks, a load test and the status numbers committed back."
-  ]
+  ],
+  "staging": {
+    "url": null,
+    "checkedAt": "2026-12-23T04:46:25.616Z",
+    "ok": false,
+    "reason": "the staging project exists and has never been deployed; it is not claimed as live"
+  }
 }
