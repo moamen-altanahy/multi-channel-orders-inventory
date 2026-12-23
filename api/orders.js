@@ -1,5 +1,6 @@
 'use strict';
 const { pool } = require('./_db');
+const { ensureAudit } = require('../db/ensure');
 const { limited } = require('./_limit');
 const L = require('../lib/logic.cjs');
 const H = require('../lib/hardening.cjs');
@@ -73,6 +74,7 @@ async function create(req, res, id) {
       ]);
       await client.query(`update products set stock = stock - $1 where id = $2`, [l.qty, l.product.id]);
     }
+    await ensureAudit(client);
     await client.query(
       `insert into audit (action, request_id, detail) values ($1,$2,$3)`,
       ['POST /api/orders', id || null, JSON.stringify({ order: orderId, units })]

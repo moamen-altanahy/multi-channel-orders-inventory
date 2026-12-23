@@ -60,3 +60,28 @@ test('order validation names every missing field', () => {
   const good = L.validateOrder({ channel: 'website', customer: 'Nour', items: [{ sku: 'A', qty: 1 }] });
   assert.equal(good.ok, true);
 });
+
+// db/schema.sql is applied by hand; a database created before the audit table existed answered 500
+// on /api/audit. These pin the create-then-read order and the retry after a failure.
+const ensureMod = require('../db/ensure');
+
+test('ensureAudit creates the table once and then stays quiet', async () => {
+  ensureMod.__reset();
+  const calls = [];
+  const pool = { query(sql) { calls.push(String(sql).replace(/\s+/g, ' ').trim()); return Promise.resolve({ rows: [] }); } };
+  await ensureMod.ensureAudit(pool);
+  await ensureMod.ensureAudit(pool);
+  assert.equal(calls.filter((c) => /^create table if not exists audit/i.test(c)).length, 1);
+  assert(calls.some((c) => /^create index if not exists audit_ts_idx/i.test(c)));
+  ensureMod.__reset();
+});
+
+test('a failed create is retried on the next request', async () => {
+  ensureMod.__reset();
+  let n = 0;
+  const pool = { query() { n += 1; return n === 1 ? Promise.reject(new Error('nope')) : Promise.resolve({ rows: [] }); } };
+  await assert.rejects(() => ensureMod.ensureAudit(pool));
+  await ensureMod.ensureAudit(pool);
+  assert(n >= 3, `expected a retry, saw ${n}`);
+  ensureMod.__reset();
+});
