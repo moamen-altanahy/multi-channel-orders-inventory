@@ -1,10 +1,10 @@
 {
   "generated": true,
-  "generatedAt": "2026-12-23T04:55:21.524Z",
-  "commit": "7eeb09d208822438d3b63564e6727d778a088217",
+  "generatedAt": "2026-12-23T07:00:00.009Z",
+  "commit": "72db0efe9c411656563d606db4dff1895f934743",
   "branch": "main",
-  "runId": "51251222657",
-  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/51251222657",
+  "runId": "51271245995",
+  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/51271245995",
   "tests": {
     "unit": 29,
     "integration": 0,
@@ -22,7 +22,7 @@
     "lines": 92.22
   },
   "load": {
-    "p95Ms": 28.8,
+    "p95Ms": 27,
     "requests": 200,
     "errors": 0,
     "rateLimited": 0
@@ -45,7 +45,7 @@
   ],
   "staging": {
     "url": null,
-    "checkedAt": "2026-12-23T04:55:21.524Z",
+    "checkedAt": "2026-12-23T07:00:00.009Z",
     "ok": false,
     "reason": "the staging project exists and has never been deployed; it is not claimed as live"
   }
