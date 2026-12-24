@@ -113,6 +113,22 @@ if (stagingUrl) {
 staging.reason = stagingCfg.reason || null;
 status.staging = staging;
 
+// The 24h error count, read from the live endpoint rather than from a local file: the sink lives in
+// each instance's own /tmp on a serverless host, so the number is per process and says so.
+const errorsBase = (process.env.BASE_URL || 'https://multi-channel-orders-inventory.vercel.app').replace(/\/$/, '');
+const monitoring = { readAt: new Date().toISOString(), source: errorsBase + '/api/errors/summary' };
+try {
+    const r = await fetch(monitoring.source, { signal: AbortSignal.timeout(8000) });
+    const body = await r.json().catch(() => ({}));
+    monitoring.httpStatus = r.status;
+    monitoring.errorsLast24h = typeof body.count === 'number' ? body.count : null;
+    monitoring.note = 'counted by the instance that answered; a serverless host runs several and recycles them';
+} catch (e) {
+    monitoring.errorsLast24h = null;
+    monitoring.error = String(e).slice(0, 120);
+}
+status.monitoring = monitoring;
+
 writeFileSync(out, JSON.stringify(status, null, 2) + '\n');
 // Loud, not silent: an impossible triple still gets written (so the page can say why) and the run fails.
 if (!consistent) {
