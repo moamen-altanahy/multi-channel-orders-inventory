@@ -1,11 +1,12 @@
-'use strict';
+"use strict";
 // Operations function: /health, /status and /status.json (vercel.json rewrites the three
 // root paths here). The numbers it serves come from status.json, written by CI.
+// eslint-disable-next-line @typescript-eslint/no-var-requires
 const kit = require('../ops/kit_node.cjs');
-const { limited } = require('./_limit');
-
-module.exports = async (req, res) => {
-    if (limited(req, res)) return;
+const _limit_1 = require("./_limit");
+async function handler(req, res) {
+    if ((0, _limit_1.limited)(req, res))
+        return;
     const kind = (req.query && req.query.kind) || 'health';
     if (kind === 'docs') {
         // The API reference, written from the handlers in this folder. /docs is rewritten here.
@@ -30,13 +31,11 @@ module.exports = async (req, res) => {
         return res.end(JSON.stringify(reference, null, 2));
     }
     const route = kind === 'status' ? '/status' : kind === 'statusjson' ? '/status.json'
-      : kind === 'demo-limited' ? '/demo/limited' : kind === 'demo-forbidden' ? '/demo/forbidden'
-      : kind === 'demo-rollback' ? '/demo/rollback'
-      : kind === 'demo-video' ? '/demo/video' : kind === 'statussections' ? '/status-sections.json' : '/health';
-    await kit.handleRaw(
-        { url: route, method: req.method, headers: req.headers, on: typeof req.on === 'function' ? req.on.bind(req) : undefined },
-        res,
-        { appName: 'Multi-channel Orders and Inventory', dbCheck: () => require('./_db').pool.query('SELECT 1'),
-          demoTxn: () => require('./demo-probe').rollbackProbe(require('./_db').pool) }
-    );
-};
+        : kind === 'demo-limited' ? '/demo/limited' : kind === 'demo-forbidden' ? '/demo/forbidden'
+            : kind === 'demo-rollback' ? '/demo/rollback'
+                : kind === 'demo-video' ? '/demo/video' : kind === 'statussections' ? '/status-sections.json' : '/health';
+    await kit.handleRaw({ url: route, method: req.method, headers: req.headers, on: typeof req.on === 'function' ? req.on.bind(req) : undefined }, res, { appName: 'Multi-channel Orders and Inventory', dbCheck: () => require('./_db').pool.query('SELECT 1'),
+        demoTxn: () => require('./demo-probe').rollbackProbe(require('./_db').pool) });
+}
+;
+module.exports = handler;

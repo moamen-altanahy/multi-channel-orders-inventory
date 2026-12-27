@@ -5,6 +5,12 @@ const os = require('node:os');
 const path = require('node:path');
 
 async function startDb() {
+    // A database this run was already given is used as it is: CI starts one Postgres for the whole
+    // job, and starting a second one beside it only made the suite slower. Without one, the suite
+    // brings its own throwaway server.
+    if (process.env.DATABASE_URL) {
+        return { url: process.env.DATABASE_URL, stop: async () => {} };
+    }
     const EmbeddedPostgres = (await import('embedded-postgres')).default;
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mc-pg-'));
     const port = 56500 + Math.floor(Math.random() * 400);

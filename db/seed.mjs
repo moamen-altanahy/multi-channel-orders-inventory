@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import pg from 'pg';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
-const L = require('../lib/logic.cjs');
+const L = require('../lib/logic.js');
 
 const url = process.env.DATABASE_URL;
 if (!url) { console.error('DATABASE_URL missing'); process.exit(1); }

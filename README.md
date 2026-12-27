@@ -7,6 +7,11 @@ A working order and inventory system, not a mockup: a real Postgres database, re
 ## Dataset
 
 - Source: UCI Machine Learning Repository, **Online Retail II** — https://archive.ics.uci.edu/dataset/502/online+retail+ii (CC BY 4.0)
+
+[![CI](https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/workflows/ci.yml/badge.svg)](https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/workflows/ci.yml)
+
+**Stack:** TypeScript (strict) · Node 22 · PostgreSQL 16 · Jest · Playwright
+**Tests:** 29 unit and integration tests under Jest, the API end-to-end checks and 6 Playwright browser tests run on every push. The badge is the latest CI run; the status page prints the counts from that run.
 - What is used: December 2011 invoices. The catalogue is the 40 SKUs with the highest December revenue; the seeded orders are the 400 earliest real invoices of that month with their real invoice numbers, customers, countries, dates, quantities and unit prices.
 - Scale in the database: 40 products, 400 orders, 1,252 order lines, **£68,696.37** revenue, **19,305** units.
 

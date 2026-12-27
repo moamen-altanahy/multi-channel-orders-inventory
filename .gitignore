@@ -11,3 +11,7 @@ e2e.log
 node_modules/
 *.log
 status.json.tmp
+dist/
+coverage/
+test-results/
+playwright-report.json
