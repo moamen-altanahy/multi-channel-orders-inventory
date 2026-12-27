@@ -1,28 +1,28 @@
 {
   "generated": true,
-  "generatedAt": "2026-12-23T09:51:25.571Z",
-  "commit": "71078bd3a9bd535c5594d118ff544bb2cd1f9010",
+  "generatedAt": "2026-12-27T16:17:51.130Z",
+  "commit": "f59827e7562d14a51e57e2aa33fac2ce9d190e01",
   "branch": "main",
-  "runId": "51302316015",
-  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/51302316015",
+  "runId": "52136257478",
+  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/52136257478",
   "tests": {
     "unit": 29,
     "integration": 0,
     "e2e": 11,
     "skipped": 0,
-    "total": 40,
-    "passed": 40,
+    "total": 46,
+    "passed": 46,
     "failed": 0,
     "valid": true
   },
   "coverage": {
-    "statements": 89,
-    "branches": 79.68,
-    "functions": 95.45,
-    "lines": 89
+    "statements": 60.28,
+    "branches": 57.39,
+    "functions": 58.66,
+    "lines": 65.56
   },
   "load": {
-    "p95Ms": 20.3,
+    "p95Ms": 45.9,
     "requests": 200,
     "errors": 0,
     "rateLimited": 0
@@ -34,7 +34,7 @@
     "moderate": 0,
     "low": 0,
     "total": 0,
-    "at": "2026-12-23"
+    "at": "2026-12-27"
   },
   "whatsNew": [
     "A production status page at /status fed by CI.",
@@ -44,9 +44,19 @@
     "CI on GitHub Actions with tests, end-to-end checks, a load test and the status numbers committed back."
   ],
   "staging": {
-    "url": null,
-    "checkedAt": "2026-12-23T09:51:25.571Z",
-    "ok": false,
-    "reason": "the staging project exists and has never been deployed; it is not claimed as live"
+    "url": "https://multi-channel-orders-inventory-staging.vercel.app",
+    "checkedAt": "2026-12-27T16:17:51.131Z",
+    "ok": true,
+    "httpStatus": 200,
+    "commit": "a4fcabf43aef",
+    "database": true,
+    "reason": null
+  },
+  "monitoring": {
+    "readAt": "2026-12-27T16:17:52.494Z",
+    "source": "https://multi-channel-orders-inventory.vercel.app/api/errors/summary",
+    "httpStatus": 404,
+    "errorsLast24h": null,
+    "note": "counted by the instance that answered; a serverless host runs several and recycles them"
   }
 }
