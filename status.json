@@ -1,10 +1,10 @@
 {
   "generated": true,
-  "generatedAt": "2026-12-29T07:37:22.223Z",
-  "commit": "9addc9f60fa06602032f55c6865958b90e4a4985",
+  "generatedAt": "2026-12-30T10:37:00.933Z",
+  "commit": "d2a3a0dc717a00e712f557ad2dba9f69fc57ee44",
   "branch": "main",
-  "runId": "52474210407",
-  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/52474210407",
+  "runId": "52732168910",
+  "runUrl": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/actions/runs/52732168910",
   "tests": {
     "unit": 29,
     "integration": 0,
@@ -22,7 +22,7 @@
     "lines": 65.56
   },
   "load": {
-    "p95Ms": 29.9,
+    "p95Ms": 35,
     "requests": 200,
     "errors": 0,
     "rateLimited": 0
@@ -34,7 +34,7 @@
     "moderate": 0,
     "low": 0,
     "total": 0,
-    "at": "2026-12-29"
+    "at": "2026-12-30"
   },
   "whatsNew": [
     "A production status page at /status fed by CI.",
@@ -45,7 +45,7 @@
   ],
   "staging": {
     "url": "https://multi-channel-orders-inventory-staging.vercel.app",
-    "checkedAt": "2026-12-29T07:37:22.223Z",
+    "checkedAt": "2026-12-30T10:37:00.933Z",
     "ok": true,
     "httpStatus": 200,
     "commit": "a4fcabf43aef",
@@ -53,7 +53,7 @@
     "reason": null
   },
   "monitoring": {
-    "readAt": "2026-12-29T07:37:24.232Z",
+    "readAt": "2026-12-30T10:37:02.372Z",
     "source": "https://multi-channel-orders-inventory.vercel.app/api/errors/summary",
     "httpStatus": 404,
     "errorsLast24h": null,
