@@ -74,7 +74,8 @@
     "indexes": "3 indexes on the order and stock lookups"
   },
   "media": {
-    "caseStudy": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/CASE-STUDY.md"
+    "caseStudy": "https://github.com/moamen-altanahy/multi-channel-orders-inventory/blob/main/docs/CASE-STUDY.md",
+    "video": "/demo/video"
   },
   "numbersUrl": "https://raw.githubusercontent.com/moamen-altanahy/multi-channel-orders-inventory/main/status.json",
   "limits": [
