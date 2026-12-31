@@ -1,0 +1,31 @@
+{
+  "slug": "multi-channel-orders-inventory",
+  "title": {"en": "Orders and inventory: 403 orders across three channels", "ar": "الطلبات والمخزون: 403 أوردر على تلات قنوات"},
+  "sub": {"en": "Every order in the app's own database: the channel it came through, the country it went to, what it was worth, and the stock behind it.", "ar": "كل أوردر في داتابيز التطبيق نفسها: القناة اللي جاي منها، والبلد اللي راح لها، وقيمته، والمخزون اللي وراه."},
+  "fact": "orders.csv",
+  "measure": "total",
+  "measure_label": {"en": "order value", "ar": "قيمة الأوردر"},
+  "date_key": "ordered_at",
+  "series_by": "date",
+  "series_label": {"en": "order value by day", "ar": "قيمة الأوردرات باليوم"},
+  "bars": {"dim": "channel", "value": "total", "top": 8},
+  "bars_label": {"en": "order value by channel", "ar": "قيمة الأوردرات بالقناة"},
+  "slices": {"col": "country", "value": "total"},
+  "slices_label": {"en": "order value by country", "ar": "قيمة الأوردرات بالبلد"},
+  "kpis": [
+    {"kind": "count", "of": "id", "label": {"en": "orders", "ar": "أوردر"}},
+    {"kind": "sum", "col": "total", "label": {"en": "order value", "ar": "قيمة الأوردرات"}},
+    {"kind": "sum", "col": "units", "label": {"en": "units", "ar": "وحدة"}},
+    {"kind": "mean", "col": "total", "label": {"en": "average order", "ar": "متوسط الأوردر"}},
+    {"kind": "count", "of": "country", "label": {"en": "countries", "ar": "بلد"}}
+  ],
+  "table": {"cols": ["invoice", "channel", "country", "ordered_at", "total"], "sort": "total", "n": 8},
+  "labels": {
+    "invoice": {"en": "invoice", "ar": "الفاتورة"},
+    "channel": {"en": "channel", "ar": "القناة"},
+    "country": {"en": "country", "ar": "البلد"},
+    "ordered_at": {"en": "ordered", "ar": "الطلب"},
+    "total": {"en": "value", "ar": "القيمة"}
+  },
+  "foot": {"en": "", "ar": ""}
+}

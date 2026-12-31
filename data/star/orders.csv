@@ -1,0 +1,404 @@
+id,invoice,channel,customer,country,ordered_at,total,units,source
+1,579899,retail,15687,United Kingdom,2011-12-01T06:33:00.000Z,48.30,18,dataset
+2,579900,retail,15951,United Kingdom,2011-12-01T06:34:00.000Z,47.12,16,dataset
+3,579901,export,12569,Germany,2011-12-01T06:35:00.000Z,54.00,3,dataset
+4,579909,retail,guest,United Kingdom,2011-12-01T06:51:00.000Z,7.65,3,dataset
+5,579910,export,14911,EIRE,2011-12-01T06:52:00.000Z,38.25,3,dataset
+6,579916,retail,15187,United Kingdom,2011-12-01T06:57:00.000Z,282.96,56,dataset
+7,579921,retail,16839,United Kingdom,2011-12-01T07:03:00.000Z,158.40,96,dataset
+8,579922,retail,13854,United Kingdom,2011-12-01T07:06:00.000Z,40.56,24,dataset
+9,579927,export,12572,Germany,2011-12-01T07:20:00.000Z,135.00,15,dataset
+10,579938,retail,14146,United Kingdom,2011-12-01T08:18:00.000Z,145.60,46,dataset
+11,579940,retail,16938,United Kingdom,2011-12-01T08:20:00.000Z,30.18,12,dataset
+12,579941,retail,16496,United Kingdom,2011-12-01T08:31:00.000Z,94.48,26,dataset
+13,579942,retail,16145,United Kingdom,2011-12-01T08:33:00.000Z,76.90,22,dataset
+14,579943,retail,13040,United Kingdom,2011-12-01T08:38:00.000Z,31.22,14,dataset
+15,579946,retail,15993,United Kingdom,2011-12-01T08:44:00.000Z,64.88,38,dataset
+16,579947,retail,15993,United Kingdom,2011-12-01T08:45:00.000Z,16.50,2,dataset
+17,579949,retail,16700,United Kingdom,2011-12-01T09:00:00.000Z,57.04,24,dataset
+18,579954,retail,16701,United Kingdom,2011-12-01T09:10:00.000Z,42.96,24,dataset
+19,579980,retail,13263,United Kingdom,2011-12-01T09:16:00.000Z,45.16,12,dataset
+20,579986,wholesale,13777,United Kingdom,2011-12-01T09:18:00.000Z,610.20,180,dataset
+21,579990,retail,14804,United Kingdom,2011-12-01T09:20:00.000Z,47.70,6,dataset
+22,580021,retail,14047,United Kingdom,2011-12-01T09:43:00.000Z,162.00,24,dataset
+23,580022,retail,14289,United Kingdom,2011-12-01T09:44:00.000Z,12.48,6,dataset
+24,580025,retail,15021,United Kingdom,2011-12-01T09:53:00.000Z,23.95,7,dataset
+25,580027,retail,14178,United Kingdom,2011-12-01T10:01:00.000Z,29.51,23,dataset
+26,580028,retail,13890,United Kingdom,2011-12-01T10:11:00.000Z,19.80,4,dataset
+27,580029,retail,15380,United Kingdom,2011-12-01T10:13:00.000Z,30.00,8,dataset
+28,580030,retail,12951,United Kingdom,2011-12-01T10:14:00.000Z,50.70,18,dataset
+29,580032,retail,14659,United Kingdom,2011-12-01T10:17:00.000Z,48.28,18,dataset
+30,580033,retail,14282,United Kingdom,2011-12-01T10:18:00.000Z,20.80,10,dataset
+31,580043,retail,14527,United Kingdom,2011-12-01T10:25:00.000Z,107.30,23,dataset
+32,580044,retail,14869,United Kingdom,2011-12-01T10:36:00.000Z,19.80,4,dataset
+33,580046,retail,16156,United Kingdom,2011-12-01T10:42:00.000Z,168.25,55,dataset
+34,580048,retail,12748,United Kingdom,2011-12-01T10:53:00.000Z,12.14,5,dataset
+35,580050,retail,14960,United Kingdom,2011-12-01T10:54:00.000Z,3.40,4,dataset
+36,580049,retail,13599,United Kingdom,2011-12-01T10:54:00.000Z,48.76,16,dataset
+37,580051,retail,12963,United Kingdom,2011-12-01T10:55:00.000Z,41.60,20,dataset
+38,580053,retail,12912,United Kingdom,2011-12-01T11:03:00.000Z,85.92,48,dataset
+39,580054,retail,18122,United Kingdom,2011-12-01T11:08:00.000Z,43.63,20,dataset
+40,580055,retail,14298,United Kingdom,2011-12-01T11:12:00.000Z,71.60,40,dataset
+41,580057,retail,12955,United Kingdom,2011-12-01T11:18:00.000Z,153.00,60,dataset
+42,580058,retail,14367,United Kingdom,2011-12-01T11:19:00.000Z,309.21,119,dataset
+43,580059,retail,17768,United Kingdom,2011-12-01T11:22:00.000Z,276.65,99,dataset
+44,580061,retail,14051,United Kingdom,2011-12-01T11:27:00.000Z,348.90,78,dataset
+45,580062,retail,15862,United Kingdom,2011-12-01T11:28:00.000Z,31.83,6,dataset
+46,580063,wholesale,17450,United Kingdom,2011-12-01T11:29:00.000Z,688.32,288,dataset
+47,580064,retail,18077,United Kingdom,2011-12-01T11:32:00.000Z,91.86,42,dataset
+48,580065,retail,15434,United Kingdom,2011-12-01T11:33:00.000Z,83.50,18,dataset
+49,580066,retail,14309,United Kingdom,2011-12-01T11:33:00.000Z,81.21,27,dataset
+50,580068,retail,17321,United Kingdom,2011-12-01T11:41:00.000Z,41.25,5,dataset
+51,580071,retail,15500,United Kingdom,2011-12-01T11:47:00.000Z,29.75,5,dataset
+52,580070,retail,12919,United Kingdom,2011-12-01T11:47:00.000Z,70.80,24,dataset
+53,580073,retail,16813,United Kingdom,2011-12-01T12:03:00.000Z,27.04,13,dataset
+54,580075,retail,17014,United Kingdom,2011-12-01T12:09:00.000Z,59.00,20,dataset
+55,580076,retail,15602,United Kingdom,2011-12-01T12:14:00.000Z,93.60,48,dataset
+56,580088,retail,17115,United Kingdom,2011-12-01T12:30:00.000Z,41.60,20,dataset
+57,580089,retail,14732,United Kingdom,2011-12-01T12:34:00.000Z,75.94,34,dataset
+58,580090,retail,13323,United Kingdom,2011-12-01T12:36:00.000Z,51.65,11,dataset
+59,580091,retail,17293,United Kingdom,2011-12-01T12:37:00.000Z,41.60,20,dataset
+60,580092,retail,13969,United Kingdom,2011-12-01T12:38:00.000Z,308.55,81,dataset
+61,580094,retail,15904,United Kingdom,2011-12-01T12:50:00.000Z,34.65,7,dataset
+62,580095,retail,14135,United Kingdom,2011-12-01T12:54:00.000Z,243.60,56,dataset
+63,580096,retail,13408,United Kingdom,2011-12-01T12:55:00.000Z,102.96,40,dataset
+64,580097,retail,14216,United Kingdom,2011-12-01T12:58:00.000Z,17.70,6,dataset
+65,580098,retail,15373,United Kingdom,2011-12-01T13:05:00.000Z,84.73,17,dataset
+66,580100,retail,16119,United Kingdom,2011-12-01T13:11:00.000Z,35.40,12,dataset
+67,580102,retail,16789,United Kingdom,2011-12-01T13:12:00.000Z,29.40,12,dataset
+68,580103,retail,16242,United Kingdom,2011-12-01T13:12:00.000Z,108.38,46,dataset
+69,580101,retail,15144,United Kingdom,2011-12-01T13:12:00.000Z,103.10,34,dataset
+70,580105,retail,17675,United Kingdom,2011-12-01T13:24:00.000Z,102.00,40,dataset
+71,580106,retail,16169,United Kingdom,2011-12-01T13:28:00.000Z,41.60,20,dataset
+72,580107,retail,15948,United Kingdom,2011-12-01T13:32:00.000Z,17.70,6,dataset
+73,580109,retail,17350,United Kingdom,2011-12-01T13:46:00.000Z,51.00,12,dataset
+74,580110,retail,17350,United Kingdom,2011-12-01T13:47:00.000Z,37.44,18,dataset
+75,580111,wholesale,12950,United Kingdom,2011-12-01T13:55:00.000Z,375.00,220,dataset
+76,580112,retail,13089,United Kingdom,2011-12-01T13:56:00.000Z,70.80,24,dataset
+77,580113,retail,14766,United Kingdom,2011-12-01T14:05:00.000Z,38.50,16,dataset
+78,580114,retail,14299,United Kingdom,2011-12-01T14:05:00.000Z,133.00,88,dataset
+79,580115,retail,guest,United Kingdom,2011-12-01T14:22:00.000Z,2072.60,308,dataset
+80,580117,retail,14655,United Kingdom,2011-12-01T14:28:00.000Z,39.60,8,dataset
+81,580118,retail,16011,United Kingdom,2011-12-01T14:31:00.000Z,91.90,26,dataset
+82,580119,retail,17920,United Kingdom,2011-12-01T14:37:00.000Z,8.32,4,dataset
+83,580120,export,12553,France,2011-12-01T14:38:00.000Z,154.02,79,dataset
+84,580123,export,12664,Finland,2011-12-01T15:07:00.000Z,80.00,2,dataset
+85,580124,export,guest,EIRE,2011-12-01T15:12:00.000Z,16.50,2,dataset
+86,580125,retail,13089,United Kingdom,2011-12-01T15:16:00.000Z,63.76,34,dataset
+87,580126,export,12562,France,2011-12-01T15:20:00.000Z,255.84,107,dataset
+88,580128,retail,17576,United Kingdom,2011-12-01T15:56:00.000Z,30.79,8,dataset
+89,580129,retail,17426,United Kingdom,2011-12-01T16:03:00.000Z,125.70,50,dataset
+90,580130,retail,17426,United Kingdom,2011-12-01T16:07:00.000Z,24.96,12,dataset
+91,580132,retail,15694,United Kingdom,2011-12-01T16:16:00.000Z,394.08,112,dataset
+92,580133,retail,15531,United Kingdom,2011-12-01T16:43:00.000Z,87.40,28,dataset
+93,580134,retail,13102,United Kingdom,2011-12-01T17:24:00.000Z,54.40,40,dataset
+94,580135,retail,14702,United Kingdom,2011-12-01T17:33:00.000Z,21.00,6,dataset
+95,580136,retail,17841,United Kingdom,2011-12-01T17:42:00.000Z,75.08,19,dataset
+96,580137,retail,17566,United Kingdom,2011-12-01T17:54:00.000Z,69.04,44,dataset
+97,580139,retail,17157,United Kingdom,2011-12-02T07:10:00.000Z,105.16,28,dataset
+98,580140,retail,14895,United Kingdom,2011-12-02T07:19:00.000Z,136.96,52,dataset
+99,580143,retail,13297,United Kingdom,2011-12-02T07:32:00.000Z,102.00,40,dataset
+100,580144,export,12684,France,2011-12-02T07:53:00.000Z,18.00,1,dataset
+101,580147,retail,17183,United Kingdom,2011-12-02T08:07:00.000Z,393.60,96,dataset
+102,580146,wholesale,guest,United Kingdom,2011-12-02T08:07:00.000Z,2828.32,514,dataset
+103,580148,retail,guest,United Kingdom,2011-12-02T08:08:00.000Z,401.88,18,dataset
+104,580152,export,12364,Belgium,2011-12-02T08:22:00.000Z,15.00,1,dataset
+105,580153,export,12762,Portugal,2011-12-02T08:23:00.000Z,306.26,89,dataset
+106,580154,export,12569,Germany,2011-12-02T08:24:00.000Z,18.00,1,dataset
+107,580155,retail,13183,United Kingdom,2011-12-02T08:30:00.000Z,120.60,52,dataset
+108,580156,retail,14897,United Kingdom,2011-12-02T08:32:00.000Z,24.96,12,dataset
+109,580158,export,12558,USA,2011-12-02T08:41:00.000Z,41.60,20,dataset
+110,580160,export,12700,France,2011-12-02T08:47:00.000Z,322.02,101,dataset
+111,580162,retail,12856,United Kingdom,2011-12-02T08:52:00.000Z,61.35,23,dataset
+112,580163,retail,12828,United Kingdom,2011-12-02T09:12:00.000Z,89.55,25,dataset
+113,580164,retail,18097,United Kingdom,2011-12-02T09:16:00.000Z,17.70,6,dataset
+114,580166,retail,13495,United Kingdom,2011-12-02T09:21:00.000Z,125.80,28,dataset
+115,580167,retail,17386,United Kingdom,2011-12-02T09:28:00.000Z,67.60,40,dataset
+116,580170,wholesale,17949,United Kingdom,2011-12-02T09:39:00.000Z,720.00,1000,dataset
+117,580173,retail,18282,United Kingdom,2011-12-02T09:43:00.000Z,25.50,2,dataset
+118,580176,wholesale,14292,United Kingdom,2011-12-02T09:49:00.000Z,85.00,100,dataset
+119,580177,retail,14292,United Kingdom,2011-12-02T09:50:00.000Z,24.96,12,dataset
+120,580178,retail,16013,United Kingdom,2011-12-02T09:53:00.000Z,451.20,96,dataset
+121,580188,retail,16440,United Kingdom,2011-12-02T10:02:00.000Z,266.59,82,dataset
+122,580189,retail,16353,United Kingdom,2011-12-02T10:02:00.000Z,237.60,48,dataset
+123,580193,retail,16899,United Kingdom,2011-12-02T10:03:00.000Z,2.08,1,dataset
+124,580208,retail,13468,United Kingdom,2011-12-02T10:07:00.000Z,19.80,4,dataset
+125,580213,retail,17495,United Kingdom,2011-12-02T10:08:00.000Z,73.67,25,dataset
+126,580214,retail,14092,United Kingdom,2011-12-02T10:10:00.000Z,24.96,12,dataset
+127,580221,retail,14092,United Kingdom,2011-12-02T10:13:00.000Z,66.70,28,dataset
+128,580256,retail,14688,United Kingdom,2011-12-02T10:24:00.000Z,2.08,1,dataset
+129,580258,retail,13798,United Kingdom,2011-12-02T10:28:00.000Z,88.80,48,dataset
+130,580259,retail,13705,United Kingdom,2011-12-02T10:32:00.000Z,79.04,44,dataset
+131,580260,retail,14085,United Kingdom,2011-12-02T10:36:00.000Z,33.60,8,dataset
+132,580262,retail,16759,United Kingdom,2011-12-02T10:42:00.000Z,42.66,18,dataset
+133,580264,wholesale,18144,United Kingdom,2011-12-02T10:46:00.000Z,232.00,160,dataset
+134,580265,export,12587,Finland,2011-12-02T10:47:00.000Z,40.00,1,dataset
+135,580272,retail,15547,United Kingdom,2011-12-02T10:52:00.000Z,51.86,16,dataset
+136,580276,retail,16426,United Kingdom,2011-12-02T10:59:00.000Z,33.96,13,dataset
+137,580277,retail,16474,United Kingdom,2011-12-02T11:02:00.000Z,77.16,32,dataset
+138,580278,retail,13560,United Kingdom,2011-12-02T11:11:00.000Z,51.17,18,dataset
+139,580279,retail,15123,United Kingdom,2011-12-02T11:12:00.000Z,162.12,60,dataset
+140,580280,retail,16133,United Kingdom,2011-12-02T11:15:00.000Z,114.96,36,dataset
+141,580281,export,12704,Finland,2011-12-02T11:15:00.000Z,125.92,49,dataset
+142,580284,retail,15311,United Kingdom,2011-12-02T11:21:00.000Z,86.46,26,dataset
+143,580286,retail,17611,United Kingdom,2011-12-02T11:28:00.000Z,27.48,10,dataset
+144,580287,retail,14594,United Kingdom,2011-12-02T11:28:00.000Z,13.85,3,dataset
+145,580289,retail,15856,United Kingdom,2011-12-02T11:32:00.000Z,150.48,72,dataset
+146,580290,retail,17221,United Kingdom,2011-12-02T11:35:00.000Z,2.95,1,dataset
+147,580291,retail,15539,United Kingdom,2011-12-02T11:36:00.000Z,56.32,22,dataset
+148,580292,retail,15856,United Kingdom,2011-12-02T11:37:00.000Z,163.20,64,dataset
+149,580293,retail,16426,United Kingdom,2011-12-02T11:38:00.000Z,10.06,4,dataset
+150,580294,retail,17364,United Kingdom,2011-12-02T11:46:00.000Z,30.65,7,dataset
+151,580295,retail,17841,United Kingdom,2011-12-02T11:49:00.000Z,15.10,4,dataset
+152,580296,retail,13780,United Kingdom,2011-12-02T11:49:00.000Z,11.05,3,dataset
+153,580297,wholesale,15769,United Kingdom,2011-12-02T11:52:00.000Z,716.00,400,dataset
+154,580298,retail,17086,United Kingdom,2011-12-02T11:54:00.000Z,46.30,12,dataset
+155,580301,retail,15271,United Kingdom,2011-12-02T12:11:00.000Z,25.20,12,dataset
+156,580303,retail,16626,United Kingdom,2011-12-02T12:18:00.000Z,91.80,36,dataset
+157,580304,retail,18055,United Kingdom,2011-12-02T12:25:00.000Z,319.95,97,dataset
+158,580305,retail,12970,United Kingdom,2011-12-02T12:26:00.000Z,53.07,19,dataset
+159,580306,retail,14250,United Kingdom,2011-12-02T12:29:00.000Z,62.70,22,dataset
+160,580308,retail,14250,United Kingdom,2011-12-02T12:30:00.000Z,12.48,6,dataset
+161,580307,retail,12970,United Kingdom,2011-12-02T12:30:00.000Z,7.18,3,dataset
+162,580309,retail,14503,United Kingdom,2011-12-02T12:46:00.000Z,81.00,68,dataset
+163,580310,retail,15570,United Kingdom,2011-12-02T12:47:00.000Z,35.40,12,dataset
+164,580311,retail,18245,United Kingdom,2011-12-02T12:48:00.000Z,83.40,32,dataset
+165,580316,retail,18109,United Kingdom,2011-12-02T13:25:00.000Z,57.85,13,dataset
+166,580317,retail,13458,United Kingdom,2011-12-02T13:29:00.000Z,102.02,38,dataset
+167,580318,retail,17686,United Kingdom,2011-12-02T13:39:00.000Z,41.60,20,dataset
+168,580320,retail,15078,United Kingdom,2011-12-02T13:40:00.000Z,66.80,32,dataset
+169,580322,wholesale,17567,United Kingdom,2011-12-02T13:48:00.000Z,232.00,160,dataset
+170,580331,retail,13017,United Kingdom,2011-12-02T13:53:00.000Z,204.00,48,dataset
+171,580351,retail,12962,United Kingdom,2011-12-02T13:55:00.000Z,24.96,12,dataset
+172,580358,retail,17238,United Kingdom,2011-12-02T14:07:00.000Z,74.43,23,dataset
+173,580357,wholesale,15856,United Kingdom,2011-12-02T14:07:00.000Z,353.40,168,dataset
+174,580360,retail,14493,United Kingdom,2011-12-02T14:14:00.000Z,113.28,38,dataset
+175,580362,retail,13884,United Kingdom,2011-12-02T14:30:00.000Z,70.65,23,dataset
+176,580363,wholesale,13868,United Kingdom,2011-12-02T14:32:00.000Z,2685.00,1500,dataset
+177,580366,retail,guest,United Kingdom,2011-12-02T14:38:00.000Z,32.63,15,dataset
+178,580367,retail,guest,United Kingdom,2011-12-02T14:39:00.000Z,1874.38,253,dataset
+179,580369,retail,guest,United Kingdom,2011-12-02T14:44:00.000Z,3.75,1,dataset
+180,580371,retail,18174,United Kingdom,2011-12-02T14:56:00.000Z,104.00,50,dataset
+181,580373,retail,14788,United Kingdom,2011-12-02T15:06:00.000Z,74.25,15,dataset
+182,580374,retail,17584,United Kingdom,2011-12-02T15:12:00.000Z,16.60,4,dataset
+183,580375,retail,14031,United Kingdom,2011-12-02T15:13:00.000Z,99.60,24,dataset
+184,580384,retail,17243,United Kingdom,2011-12-04T08:10:00.000Z,127.05,53,dataset
+185,580385,retail,16326,United Kingdom,2011-12-04T08:11:00.000Z,8.40,4,dataset
+186,580386,retail,18065,United Kingdom,2011-12-04T08:29:00.000Z,56.16,20,dataset
+187,580387,retail,18065,United Kingdom,2011-12-04T08:29:00.000Z,35.40,12,dataset
+188,580388,retail,18065,United Kingdom,2011-12-04T08:30:00.000Z,33.30,2,dataset
+189,580389,retail,12952,United Kingdom,2011-12-04T08:35:00.000Z,25.20,12,dataset
+190,580393,retail,16438,United Kingdom,2011-12-04T08:51:00.000Z,2.95,1,dataset
+191,580394,retail,14397,United Kingdom,2011-12-04T08:53:00.000Z,93.60,48,dataset
+192,580395,retail,17629,United Kingdom,2011-12-04T08:56:00.000Z,17.70,6,dataset
+193,580396,retail,13838,United Kingdom,2011-12-04T09:00:00.000Z,8.85,3,dataset
+194,580397,retail,13558,United Kingdom,2011-12-04T09:24:00.000Z,6.30,6,dataset
+195,580399,retail,13471,United Kingdom,2011-12-04T09:45:00.000Z,45.93,15,dataset
+196,580401,retail,17618,United Kingdom,2011-12-04T09:50:00.000Z,33.00,4,dataset
+197,580400,retail,16561,United Kingdom,2011-12-04T09:50:00.000Z,60.15,17,dataset
+198,580402,retail,13536,United Kingdom,2011-12-04T09:55:00.000Z,151.05,53,dataset
+199,580403,retail,17858,United Kingdom,2011-12-04T09:56:00.000Z,15.90,2,dataset
+200,580404,retail,13596,United Kingdom,2011-12-04T10:01:00.000Z,11.70,6,dataset
+201,580405,retail,14720,United Kingdom,2011-12-04T10:02:00.000Z,12.48,6,dataset
+202,580419,retail,16283,United Kingdom,2011-12-04T10:08:00.000Z,24.96,12,dataset
+203,580469,retail,14583,United Kingdom,2011-12-04T10:32:00.000Z,36.78,27,dataset
+204,580482,retail,16033,United Kingdom,2011-12-04T10:44:00.000Z,71.51,19,dataset
+205,580490,retail,15773,United Kingdom,2011-12-04T10:48:00.000Z,24.96,12,dataset
+206,580500,retail,17131,United Kingdom,2011-12-04T10:52:00.000Z,33.05,11,dataset
+207,580501,retail,14546,United Kingdom,2011-12-04T11:00:00.000Z,56.45,15,dataset
+208,580502,retail,16931,United Kingdom,2011-12-04T11:15:00.000Z,87.13,32,dataset
+209,580503,retail,13956,United Kingdom,2011-12-04T11:20:00.000Z,23.70,6,dataset
+210,580504,retail,17936,United Kingdom,2011-12-04T11:32:00.000Z,14.74,10,dataset
+211,580505,retail,15867,United Kingdom,2011-12-04T11:32:00.000Z,92.26,26,dataset
+212,580506,retail,13319,United Kingdom,2011-12-04T11:34:00.000Z,110.88,60,dataset
+213,580509,export,12719,France,2011-12-04T11:45:00.000Z,50.85,5,dataset
+214,580511,export,12560,Germany,2011-12-04T11:54:00.000Z,182.40,44,dataset
+215,580512,export,12673,Germany,2011-12-04T11:55:00.000Z,98.40,32,dataset
+216,580513,retail,14456,United Kingdom,2011-12-04T11:59:00.000Z,26.78,14,dataset
+217,580514,retail,16905,United Kingdom,2011-12-04T12:01:00.000Z,21.90,12,dataset
+218,580516,retail,17954,United Kingdom,2011-12-04T12:15:00.000Z,14.75,5,dataset
+219,580518,retail,13435,United Kingdom,2011-12-04T12:45:00.000Z,70.80,24,dataset
+220,580519,wholesale,guest,United Kingdom,2011-12-04T12:51:00.000Z,2514.80,475,dataset
+221,580520,retail,13521,United Kingdom,2011-12-04T12:55:00.000Z,36.37,9,dataset
+222,580523,retail,17827,United Kingdom,2011-12-04T13:00:00.000Z,54.85,15,dataset
+223,580524,retail,13704,United Kingdom,2011-12-04T13:13:00.000Z,42.45,11,dataset
+224,580525,retail,13630,United Kingdom,2011-12-04T13:16:00.000Z,158.40,96,dataset
+225,580526,retail,16535,United Kingdom,2011-12-04T13:18:00.000Z,63.75,5,dataset
+226,580527,retail,13736,United Kingdom,2011-12-04T13:19:00.000Z,16.31,5,dataset
+227,580529,retail,14658,United Kingdom,2011-12-04T13:35:00.000Z,2.95,1,dataset
+228,580531,export,12569,Germany,2011-12-04T13:47:00.000Z,18.00,1,dataset
+229,580532,wholesale,13098,United Kingdom,2011-12-04T13:54:00.000Z,337.92,168,dataset
+230,580535,retail,16988,United Kingdom,2011-12-04T14:02:00.000Z,22.95,13,dataset
+231,580534,export,12724,France,2011-12-04T14:02:00.000Z,55.44,19,dataset
+232,580536,export,12490,France,2011-12-04T14:07:00.000Z,74.80,13,dataset
+233,580538,retail,14075,United Kingdom,2011-12-05T06:38:00.000Z,85.92,48,dataset
+234,580539,retail,18180,United Kingdom,2011-12-05T06:39:00.000Z,107.15,53,dataset
+235,580540,retail,13417,United Kingdom,2011-12-05T06:49:00.000Z,65.93,17,dataset
+236,580541,retail,15358,United Kingdom,2011-12-05T07:03:00.000Z,17.40,12,dataset
+237,580543,retail,18223,United Kingdom,2011-12-05T07:11:00.000Z,157.92,60,dataset
+238,580545,export,12782,Portugal,2011-12-05T07:16:00.000Z,36.50,11,dataset
+239,580548,export,12569,Germany,2011-12-05T07:41:00.000Z,18.00,1,dataset
+240,580552,retail,15572,United Kingdom,2011-12-05T08:09:00.000Z,59.61,25,dataset
+241,580555,export,14911,EIRE,2011-12-05T08:18:00.000Z,163.20,64,dataset
+242,580558,export,14931,Channel Islands,2011-12-05T08:19:00.000Z,134.40,32,dataset
+243,580595,retail,14194,United Kingdom,2011-12-05T08:38:00.000Z,125.50,40,dataset
+244,580596,retail,15392,United Kingdom,2011-12-05T09:01:00.000Z,61.20,24,dataset
+245,580598,retail,17526,United Kingdom,2011-12-05T09:05:00.000Z,11.70,6,dataset
+246,580599,retail,12925,United Kingdom,2011-12-05T09:11:00.000Z,24.96,12,dataset
+247,580600,retail,12841,United Kingdom,2011-12-05T09:13:00.000Z,17.70,6,dataset
+248,580608,retail,16811,United Kingdom,2011-12-05T09:39:00.000Z,24.75,5,dataset
+249,580607,retail,15290,United Kingdom,2011-12-05T09:39:00.000Z,17.70,6,dataset
+250,580610,retail,guest,United Kingdom,2011-12-05T09:48:00.000Z,3158.18,144,dataset
+251,580611,retail,12748,United Kingdom,2011-12-05T09:49:00.000Z,36.71,25,dataset
+252,580612,retail,guest,United Kingdom,2011-12-05T09:58:00.000Z,3152.61,152,dataset
+253,580613,retail,14759,United Kingdom,2011-12-05T10:03:00.000Z,97.73,25,dataset
+254,580614,retail,16500,United Kingdom,2011-12-05T10:04:00.000Z,35.40,12,dataset
+255,580615,retail,16873,United Kingdom,2011-12-05T10:05:00.000Z,167.66,72,dataset
+256,580622,retail,17006,United Kingdom,2011-12-05T10:09:00.000Z,12.48,6,dataset
+257,580630,retail,12913,United Kingdom,2011-12-05T10:11:00.000Z,88.50,30,dataset
+258,580632,retail,16360,United Kingdom,2011-12-05T10:16:00.000Z,127.83,71,dataset
+259,580633,retail,17579,United Kingdom,2011-12-05T10:28:00.000Z,24.37,9,dataset
+260,580634,retail,14060,United Kingdom,2011-12-05T10:29:00.000Z,93.60,48,dataset
+261,580635,retail,14649,United Kingdom,2011-12-05T10:30:00.000Z,33.64,13,dataset
+262,580637,retail,15033,United Kingdom,2011-12-05T10:40:00.000Z,23.60,8,dataset
+263,580638,export,12381,Norway,2011-12-05T10:44:00.000Z,77.71,14,dataset
+264,580639,retail,17254,United Kingdom,2011-12-05T10:46:00.000Z,1.70,2,dataset
+265,580640,retail,16910,United Kingdom,2011-12-05T10:51:00.000Z,11.21,4,dataset
+266,580642,retail,13311,United Kingdom,2011-12-05T10:55:00.000Z,29.50,10,dataset
+267,580643,retail,14547,United Kingdom,2011-12-05T10:59:00.000Z,113.20,38,dataset
+268,580644,retail,16904,United Kingdom,2011-12-05T11:10:00.000Z,37.54,23,dataset
+269,580647,retail,14083,United Kingdom,2011-12-05T11:14:00.000Z,6.24,3,dataset
+270,580648,export,12628,Germany,2011-12-05T11:15:00.000Z,38.80,11,dataset
+271,580651,retail,16851,United Kingdom,2011-12-05T11:32:00.000Z,11.70,6,dataset
+272,580653,retail,17706,United Kingdom,2011-12-05T11:34:00.000Z,207.76,70,dataset
+273,580654,retail,15854,United Kingdom,2011-12-05T11:37:00.000Z,1.69,1,dataset
+274,580656,retail,15621,United Kingdom,2011-12-05T11:40:00.000Z,61.20,24,dataset
+275,580657,retail,14696,United Kingdom,2011-12-05T11:43:00.000Z,38.85,7,dataset
+276,580658,retail,17090,United Kingdom,2011-12-05T11:44:00.000Z,102.00,24,dataset
+277,580659,retail,17811,United Kingdom,2011-12-05T11:46:00.000Z,14.30,6,dataset
+278,580660,wholesale,16592,United Kingdom,2011-12-05T11:49:00.000Z,239.10,150,dataset
+279,580661,retail,17218,United Kingdom,2011-12-05T11:52:00.000Z,29.16,14,dataset
+280,580662,wholesale,15856,United Kingdom,2011-12-05T11:58:00.000Z,408.00,160,dataset
+281,580665,wholesale,16684,United Kingdom,2011-12-05T12:06:00.000Z,958.20,356,dataset
+282,580667,retail,15031,United Kingdom,2011-12-05T12:19:00.000Z,14.20,2,dataset
+283,580669,retail,15159,United Kingdom,2011-12-05T12:25:00.000Z,258.19,69,dataset
+284,580670,retail,18044,United Kingdom,2011-12-05T12:26:00.000Z,45.00,16,dataset
+285,580672,retail,17920,United Kingdom,2011-12-05T12:29:00.000Z,29.13,11,dataset
+286,580673,retail,13089,United Kingdom,2011-12-05T12:30:00.000Z,673.44,252,dataset
+287,580675,retail,15640,United Kingdom,2011-12-05T12:35:00.000Z,213.06,84,dataset
+288,580677,retail,16200,United Kingdom,2011-12-05T12:40:00.000Z,65.40,27,dataset
+289,580679,retail,18198,United Kingdom,2011-12-05T12:49:00.000Z,104.85,27,dataset
+290,580678,retail,18015,United Kingdom,2011-12-05T12:49:00.000Z,2.95,1,dataset
+291,580680,wholesale,13001,United Kingdom,2011-12-05T12:51:00.000Z,332.10,198,dataset
+292,580684,retail,13305,United Kingdom,2011-12-05T13:15:00.000Z,94.60,46,dataset
+293,580685,retail,17676,United Kingdom,2011-12-05T13:16:00.000Z,42.20,16,dataset
+294,580687,retail,16379,United Kingdom,2011-12-05T13:38:00.000Z,53.04,30,dataset
+295,580688,retail,15550,United Kingdom,2011-12-05T13:38:00.000Z,60.01,13,dataset
+296,580692,retail,13173,United Kingdom,2011-12-05T13:51:00.000Z,11.80,4,dataset
+297,580695,retail,13230,United Kingdom,2011-12-05T14:03:00.000Z,83.76,19,dataset
+298,580696,retail,17757,United Kingdom,2011-12-05T14:04:00.000Z,104.10,62,dataset
+299,580700,retail,14219,United Kingdom,2011-12-05T14:23:00.000Z,41.70,14,dataset
+300,580705,export,12683,France,2011-12-05T14:28:00.000Z,5.00,5,dataset
+301,580706,export,12683,France,2011-12-05T14:31:00.000Z,85.00,5,dataset
+302,580712,retail,13021,United Kingdom,2011-12-05T14:37:00.000Z,19.80,4,dataset
+303,580716,export,12367,Denmark,2011-12-05T14:48:00.000Z,18.00,1,dataset
+304,580717,retail,14608,United Kingdom,2011-12-05T14:52:00.000Z,473.55,117,dataset
+305,580719,retail,14739,United Kingdom,2011-12-05T14:54:00.000Z,204.00,80,dataset
+306,580720,retail,14629,United Kingdom,2011-12-05T14:55:00.000Z,67.23,9,dataset
+307,580721,retail,15274,United Kingdom,2011-12-05T14:57:00.000Z,35.40,12,dataset
+308,580722,retail,13985,United Kingdom,2011-12-05T15:06:00.000Z,63.76,34,dataset
+309,580723,retail,15856,United Kingdom,2011-12-05T15:09:00.000Z,17.70,6,dataset
+310,580725,retail,15932,United Kingdom,2011-12-05T15:13:00.000Z,81.60,32,dataset
+311,580727,retail,14096,United Kingdom,2011-12-05T15:17:00.000Z,2739.48,271,dataset
+312,580729,retail,guest,United Kingdom,2011-12-05T15:24:00.000Z,2444.73,326,dataset
+313,580730,retail,guest,United Kingdom,2011-12-05T15:28:00.000Z,1762.19,254,dataset
+314,580731,retail,17383,United Kingdom,2011-12-05T15:36:00.000Z,5.90,2,dataset
+315,580733,retail,16929,United Kingdom,2011-12-06T06:37:00.000Z,17.00,4,dataset
+316,580734,export,12766,Portugal,2011-12-06T06:46:00.000Z,271.60,60,dataset
+317,580735,retail,17728,United Kingdom,2011-12-06T06:52:00.000Z,120.60,44,dataset
+318,580736,export,12716,France,2011-12-06T06:55:00.000Z,36.00,2,dataset
+319,580737,retail,14140,United Kingdom,2011-12-06T07:05:00.000Z,17.70,6,dataset
+320,580738,retail,17666,United Kingdom,2011-12-06T07:06:00.000Z,24.96,12,dataset
+321,580739,retail,guest,United Kingdom,2011-12-06T07:09:00.000Z,6.24,3,dataset
+322,580742,wholesale,13694,United Kingdom,2011-12-06T07:30:00.000Z,525.00,300,dataset
+323,580744,retail,13694,United Kingdom,2011-12-06T07:31:00.000Z,128.88,72,dataset
+324,580746,export,12584,Italy,2011-12-06T07:35:00.000Z,53.10,18,dataset
+325,580750,retail,12749,United Kingdom,2011-12-06T07:56:00.000Z,30.00,8,dataset
+326,580752,export,12478,Greece,2011-12-06T07:56:00.000Z,179.33,16,dataset
+327,580753,export,12682,France,2011-12-06T08:00:00.000Z,130.51,38,dataset
+328,580754,wholesale,guest,United Kingdom,2011-12-06T08:05:00.000Z,2669.72,497,dataset
+329,580756,export,12723,France,2011-12-06T08:19:00.000Z,18.00,1,dataset
+330,580757,retail,13709,United Kingdom,2011-12-06T08:27:00.000Z,96.16,28,dataset
+331,580759,retail,17593,United Kingdom,2011-12-06T08:30:00.000Z,19.80,4,dataset
+332,580760,retail,12877,United Kingdom,2011-12-06T08:30:00.000Z,8.50,10,dataset
+333,580763,retail,16013,United Kingdom,2011-12-06T08:36:00.000Z,475.20,96,dataset
+334,580772,retail,15992,United Kingdom,2011-12-06T09:00:00.000Z,13.52,8,dataset
+335,580776,retail,14562,United Kingdom,2011-12-06T09:05:00.000Z,59.98,15,dataset
+336,580774,retail,13994,United Kingdom,2011-12-06T09:05:00.000Z,25.50,2,dataset
+337,580777,retail,14547,United Kingdom,2011-12-06T09:06:00.000Z,44.55,9,dataset
+338,580778,retail,16949,United Kingdom,2011-12-06T09:07:00.000Z,8.50,10,dataset
+339,580822,retail,17884,United Kingdom,2011-12-06T09:33:00.000Z,16.83,6,dataset
+340,580830,retail,14825,United Kingdom,2011-12-06T09:38:00.000Z,13.52,8,dataset
+341,580831,retail,14418,United Kingdom,2011-12-06T09:39:00.000Z,122.94,68,dataset
+342,580833,retail,16764,United Kingdom,2011-12-06T09:41:00.000Z,41.78,15,dataset
+343,580848,retail,18005,United Kingdom,2011-12-06T09:51:00.000Z,4.25,1,dataset
+344,580865,retail,17914,United Kingdom,2011-12-06T09:58:00.000Z,9.98,3,dataset
+345,580872,retail,18283,United Kingdom,2011-12-06T10:02:00.000Z,29.59,16,dataset
+346,580873,wholesale,15061,United Kingdom,2011-12-06T10:06:00.000Z,1401.60,128,dataset
+347,580874,retail,14735,United Kingdom,2011-12-06T10:09:00.000Z,127.44,42,dataset
+348,580876,retail,14071,United Kingdom,2011-12-06T10:12:00.000Z,9.20,6,dataset
+349,580877,retail,17250,United Kingdom,2011-12-06T10:15:00.000Z,30.60,4,dataset
+350,580879,retail,17346,United Kingdom,2011-12-06T10:18:00.000Z,69.37,29,dataset
+351,580878,retail,14113,United Kingdom,2011-12-06T10:18:00.000Z,306.00,72,dataset
+352,580880,retail,14121,United Kingdom,2011-12-06T10:19:00.000Z,42.96,24,dataset
+353,580882,retail,12971,United Kingdom,2011-12-06T10:20:00.000Z,70.80,24,dataset
+354,580883,retail,16979,United Kingdom,2011-12-06T10:21:00.000Z,170.65,27,dataset
+355,580884,retail,15907,United Kingdom,2011-12-06T10:21:00.000Z,27.11,12,dataset
+356,580885,retail,16353,United Kingdom,2011-12-06T10:23:00.000Z,356.40,72,dataset
+357,580888,retail,14110,United Kingdom,2011-12-06T10:26:00.000Z,325.44,96,dataset
+358,580889,retail,14071,United Kingdom,2011-12-06T10:27:00.000Z,4.16,2,dataset
+359,580891,retail,17481,United Kingdom,2011-12-06T10:28:00.000Z,35.40,12,dataset
+360,580890,wholesale,15189,United Kingdom,2011-12-06T10:28:00.000Z,252.00,120,dataset
+361,580893,retail,17290,United Kingdom,2011-12-06T10:38:00.000Z,8.03,2,dataset
+362,580894,retail,13408,United Kingdom,2011-12-06T10:41:00.000Z,204.00,80,dataset
+363,580902,retail,13881,United Kingdom,2011-12-06T10:50:00.000Z,204.00,80,dataset
+364,580903,retail,14606,United Kingdom,2011-12-06T10:56:00.000Z,31.35,4,dataset
+365,580904,retail,15311,United Kingdom,2011-12-06T10:59:00.000Z,32.68,13,dataset
+366,580905,retail,16313,United Kingdom,2011-12-06T11:02:00.000Z,29.10,18,dataset
+367,580906,retail,13104,United Kingdom,2011-12-06T11:10:00.000Z,162.72,48,dataset
+368,580907,retail,13507,United Kingdom,2011-12-06T11:13:00.000Z,57.00,20,dataset
+369,580908,retail,16495,United Kingdom,2011-12-06T11:20:00.000Z,8.85,3,dataset
+370,580909,retail,18225,United Kingdom,2011-12-06T11:27:00.000Z,59.30,26,dataset
+371,580911,retail,14503,United Kingdom,2011-12-06T11:30:00.000Z,73.90,28,dataset
+372,580914,retail,14871,United Kingdom,2011-12-06T11:42:00.000Z,25.00,6,dataset
+373,580937,retail,16143,United Kingdom,2011-12-06T12:13:00.000Z,24.96,12,dataset
+374,580939,retail,14907,United Kingdom,2011-12-06T12:14:00.000Z,96.02,34,dataset
+375,580955,export,12442,Spain,2011-12-06T12:22:00.000Z,28.00,1,dataset
+376,580956,retail,17841,United Kingdom,2011-12-06T12:23:00.000Z,61.45,13,dataset
+377,580958,retail,17266,United Kingdom,2011-12-06T12:30:00.000Z,15.04,7,dataset
+378,580959,retail,14673,United Kingdom,2011-12-06T12:31:00.000Z,195.53,77,dataset
+379,580960,retail,16016,United Kingdom,2011-12-06T12:35:00.000Z,23.42,10,dataset
+380,580962,retail,17119,United Kingdom,2011-12-06T12:40:00.000Z,20.80,10,dataset
+381,580961,retail,14572,United Kingdom,2011-12-06T12:40:00.000Z,111.90,10,dataset
+382,580963,retail,14868,United Kingdom,2011-12-06T12:49:00.000Z,166.59,51,dataset
+383,580964,retail,15822,United Kingdom,2011-12-06T12:50:00.000Z,23.40,12,dataset
+384,580965,export,12417,Belgium,2011-12-06T12:52:00.000Z,96.00,7,dataset
+385,580967,retail,14216,United Kingdom,2011-12-06T12:56:00.000Z,25.50,10,dataset
+386,580973,retail,12820,United Kingdom,2011-12-06T13:12:00.000Z,59.45,15,dataset
+387,580974,retail,14293,United Kingdom,2011-12-06T13:17:00.000Z,80.05,23,dataset
+388,580976,retail,guest,United Kingdom,2011-12-06T13:29:00.000Z,5.29,1,dataset
+389,580977,retail,16569,United Kingdom,2011-12-06T13:32:00.000Z,45.00,12,dataset
+390,580978,wholesale,13078,United Kingdom,2011-12-06T13:36:00.000Z,547.84,456,dataset
+391,580979,export,12362,Belgium,2011-12-06T13:40:00.000Z,74.80,13,dataset
+392,580980,retail,17730,United Kingdom,2011-12-06T13:43:00.000Z,405.00,108,dataset
+393,580981,retail,16201,United Kingdom,2011-12-06T14:02:00.000Z,83.38,52,dataset
+394,580982,retail,17861,United Kingdom,2011-12-06T14:21:00.000Z,24.82,6,dataset
+395,580983,retail,guest,United Kingdom,2011-12-06T14:26:00.000Z,1504.54,150,dataset
+396,580985,wholesale,17389,United Kingdom,2011-12-06T14:33:00.000Z,862.40,224,dataset
+397,580986,export,12650,France,2011-12-06T14:34:00.000Z,80.50,14,dataset
+398,580987,retail,17389,United Kingdom,2011-12-06T14:35:00.000Z,720.00,96,dataset
+399,580988,retail,18154,United Kingdom,2011-12-06T14:41:00.000Z,13.52,8,dataset
+400,580992,retail,14282,United Kingdom,2011-12-06T15:04:00.000Z,8.50,10,dataset
+401,,website,Demo · one unit,,2026-12-31T20:57:25.302Z,0.85,1,app
+402,,wholesale,Demo · big basket,,2026-12-31T20:57:25.303Z,12310.80,12,app
+403,,retail,Demo · boundary price,,2026-12-31T20:57:25.305Z,1.70,2,app
