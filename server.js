@@ -23,7 +23,8 @@ const ROUTES = {
 };
 const STATIC = {
     '/': 'index.html', '/app.js': 'app.js', '/kit.css': 'kit.css', '/kit.js': 'kit.js',
-    '/demo/video': 'docs/walkthrough-video.mp4'
+    '/demo/video': 'docs/walkthrough-video.mp4',
+    '/dashboard': '../dashboard/dashboard.html'
 };
 const PORT = Number(process.env.PORT || 3000);
 function dbCheck() {
